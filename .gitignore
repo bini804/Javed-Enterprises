@@ -1,0 +1,8 @@
+data/
+.env
+.env.*
+admin-config.json
+node_modules/
+*.sqlite
+*.sqlite-*
+*.zip
